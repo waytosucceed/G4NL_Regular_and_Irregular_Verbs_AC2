@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Yesterday, I _______ a letter to my friend.",
+    "options": ["Write", "Wrote", "Written"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "She _______ the car yesterday to the mechanic.",
+    "options": ["Fix", "Fixed", "Fixing"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "They _______ flowers in the garden last week.",
+    "options": ["Gather", "Gathering", "Gathered"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "He _______ a coin on the table.",
+    "options": ["Bet", "Bets", "Betting"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "We _______ to the park every morning yesterday.",
+    "options": ["Jog", "Jogged", "Jogging"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "She _______ a story to the children yesterday.",
+    "options": ["Said", "Say", "Saying"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "He _______ the table carefully before the guests arrived.",
+    "options": ["Lay", "Laid", "Laying"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "They _______ loudly when the joke was funny.",
+    "options": ["Laugh", "Laughed", "Laughing"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "I _______ my homework before dinner.",
+    "options": ["Did", "Do", "Doing"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "He _______ the book to his friend yesterday.",
+    "options": ["Give", "Gave", "Given"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which verb in the sentence is regular?<br> ‘She washed the car before going to school.’",
+    "options": ["Washed", "Going", "School"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which verb in the sentence is irregular?<br> ‘He threw the ball to his friend.’",
+    "options": ["Threw", "Ball", "Friend"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Identify the regular verb in this sentence:<br> ‘She yelled loudly when she saw the surprise.’",
+    "options": ["Surprise", "Saw", "Yelled"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which verb is irregular?<br> ‘She made a cake for her mother’s birthday.’",
+    "options": ["Cake", "Made", "Birthday"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Identify the regular verb:<br> ‘He knocked on the door loudly.’",
+    "options": ["Knocked", "Loudly", "Door"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "“Jogged” is a regular verb.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "“Threw” is an irregular verb.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18",
+    "question": "“Gathered” is an irregular verb.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "“Kept” is an irregular verb.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "“Yelled” is an irregular verb.",
+    "options": ["True", "False"],
+    "correct": 1
+  }
+]
